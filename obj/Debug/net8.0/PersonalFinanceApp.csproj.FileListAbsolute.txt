@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\PersonalFinanceApp\bin\Debug\net8.0\PersonalFinanceApp.exe
+C:\Users\Admin\source\repos\PersonalFinanceApp\bin\Debug\net8.0\PersonalFinanceApp.deps.json
+C:\Users\Admin\source\repos\PersonalFinanceApp\bin\Debug\net8.0\PersonalFinanceApp.runtimeconfig.json
+C:\Users\Admin\source\repos\PersonalFinanceApp\bin\Debug\net8.0\PersonalFinanceApp.dll
+C:\Users\Admin\source\repos\PersonalFinanceApp\bin\Debug\net8.0\PersonalFinanceApp.pdb
+C:\Users\Admin\source\repos\PersonalFinanceApp\obj\Debug\net8.0\PersonalFinanceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\PersonalFinanceApp\obj\Debug\net8.0\PersonalFinanceApp.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\PersonalFinanceApp\obj\Debug\net8.0\PersonalFinanceApp.AssemblyInfo.cs
+C:\Users\Admin\source\repos\PersonalFinanceApp\obj\Debug\net8.0\PersonalFinanceApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\PersonalFinanceApp\obj\Debug\net8.0\PersonalFinanceApp.dll
+C:\Users\Admin\source\repos\PersonalFinanceApp\obj\Debug\net8.0\refint\PersonalFinanceApp.dll
+C:\Users\Admin\source\repos\PersonalFinanceApp\obj\Debug\net8.0\PersonalFinanceApp.pdb
+C:\Users\Admin\source\repos\PersonalFinanceApp\obj\Debug\net8.0\PersonalFinanceApp.genruntimeconfig.cache
+C:\Users\Admin\source\repos\PersonalFinanceApp\obj\Debug\net8.0\ref\PersonalFinanceApp.dll
